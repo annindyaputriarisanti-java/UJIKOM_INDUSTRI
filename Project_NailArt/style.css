@@ -1,0 +1,97 @@
+/* REGISTER PAGE */
+
+.register-section {
+    padding: 60px 0;
+}
+
+
+/* Judul */
+
+.register-section h2 {
+    color: #ff69b4;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+
+/* Card Form */
+
+.register-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Label */
+
+.register-card label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+
+/* Input */
+
+.register-card .form-control {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.register-card .form-control:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.3);
+}
+
+
+/* Tombol Register */
+
+.btn-register {
+    width: 100%;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-register:hover {
+    background-color: #e754a3;
+    transform: scale(1.02);
+}
+
+
+/* Tabel User */
+
+.table-user {
+    margin-top: 40px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-user thead {
+    background-color: #ff69b4;
+    color: white;
+}
+
+.table-user th,
+.table-user td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .register-card {
+        padding: 20px;
+    }
+    .register-section h2 {
+        font-size: 28px;
+    }
+}

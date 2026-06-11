@@ -1,0 +1,22 @@
+project-nailart/
+│
+├── index.php
+├── produk.php
+├── login.php
+├── register.php
+│
+├── partials/
+│   ├── header.php
+│   └── footer.php
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── images/
+    ├── hero.jpg
+    ├── nail1.jpg
+    ├── nail2.jpg
+    └── nail3.jpg
