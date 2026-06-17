@@ -1,0 +1,1 @@
+Project_NailArt adalah website bertema UMKM yang digunakan untuk mempromosikan jasa dan produk nail art. Website ini dibuat menggunakan Visual Studio Code + Bootstrap + PHP + JavaScript + CSS + HTML dengan konsep multipage, sehingga tidak hanya satu halaman panjang.
