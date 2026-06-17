@@ -8,7 +8,7 @@
 /* Judul */
 
 .register-section h2 {
-    color: #ff69b4;
+    color: #ff6969;
     font-weight: bold;
     margin-bottom: 30px;
 }
@@ -17,7 +17,7 @@
 /* Card Form */
 
 .register-card {
-    background: #ffffff;
+    background: #0edcef;
     padding: 30px;
     border-radius: 15px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
@@ -50,7 +50,7 @@
 .btn-register {
     width: 100%;
     background-color: #ff69b4;
-    color: white;
+    color: rgb(232, 84, 212);
     border: none;
     padding: 12px;
     border-radius: 10px;
@@ -74,7 +74,7 @@
 }
 
 .table-user thead {
-    background-color: #ff69b4;
+    background-color: #6999ff;
     color: white;
 }
 
